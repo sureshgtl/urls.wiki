@@ -11,3 +11,13 @@ https://www.lifewire.com/internet-protocol-tutorial-subnets-818378
 Writing shell scripts with UX: https://codeburst.io/13-tips-tricks-for-writing-shell-scripts-with-awesome-ux-19a525ae05ae
 
 GNU reference : https://www.gnu.org/software/bash/manual/bashref.html#Shell-Commands
+
+http://fsl.fmrib.ox.ac.uk/fslcourse/lectures/scripting/all.htm
+
+Backup & Restoring: https://help.ubuntu.com/lts/serverguide/backup-shellscripts.html.en
+
+try at home:
+
+https://devhints.io/bash
+
+
