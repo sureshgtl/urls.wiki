@@ -9,3 +9,5 @@ today() { echo -n "Today's date is: " date +"%A, %B %-d, %Y" }
 https://www.lifewire.com/internet-protocol-tutorial-subnets-818378
 
 Writing shell scripts with UX: https://codeburst.io/13-tips-tricks-for-writing-shell-scripts-with-awesome-ux-19a525ae05ae
+
+GNU reference : https://www.gnu.org/software/bash/manual/bashref.html#Shell-Commands
