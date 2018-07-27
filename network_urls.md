@@ -1,0 +1,1 @@
+https://www.eiseverywhere.com/file_uploads/bb3804467058cd3608b6f224b8edece9_networkbasicsreviewv2.pdf
