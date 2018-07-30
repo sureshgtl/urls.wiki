@@ -1,0 +1,1 @@
+https://www.springpeople.com/shell-scripting-deep-dive-training
