@@ -20,4 +20,6 @@ try at home:
 
 https://devhints.io/bash
 
+Must read:https://github.com/nairuzabulhul/E-Books/blob/master/Shell%20Scripting/Mastering%20Linux%20Shell%20Scripting%20%5BeBook%5D.pdf
+
 
