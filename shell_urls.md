@@ -16,10 +16,17 @@ http://fsl.fmrib.ox.ac.uk/fslcourse/lectures/scripting/all.htm
 
 Backup & Restoring: https://help.ubuntu.com/lts/serverguide/backup-shellscripts.html.en
 
+
 try at home:
 
 https://devhints.io/bash
 
 Must read:https://github.com/nairuzabulhul/E-Books/blob/master/Shell%20Scripting/Mastering%20Linux%20Shell%20Scripting%20%5BeBook%5D.pdf
+
+Tdlp:
+
+https://www.tldp.org/LDP/Bash-Beginners-Guide/Bash-Beginners-Guide.pdf
+https://www.tldp.org/LDP/abs/abs-guide.pdf
+https://www.tldp.org/HOWTO/pdf/Bash-Prog-Intro-HOWTO.pdf
 
 
