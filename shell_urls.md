@@ -26,7 +26,9 @@ Must read:https://github.com/nairuzabulhul/E-Books/blob/master/Shell%20Scripting
 Tdlp:
 
 https://www.tldp.org/LDP/Bash-Beginners-Guide/Bash-Beginners-Guide.pdf
+
 https://www.tldp.org/LDP/abs/abs-guide.pdf
+
 https://www.tldp.org/HOWTO/pdf/Bash-Prog-Intro-HOWTO.pdf
 
 
