@@ -104,4 +104,32 @@ echo $jarUrl
 mkdir -p /opt/server/
 wget -O /opt/server/server.jar -q -N $jarUrl
 
+*****************************************************************************
+
+node {
+    stage('Poll SCM'){
+        poll: true
+        interval: '* * * * *'
+        git url:'http://admin@bitbucket.eample.com/scm/news/jpl_repo.git', branch: 'master', credentialsId: 'someadmin'
+    }
+    
+    stage('Build'){
+        //def mvn = tool 'Maven'
+        bat 'mvn clean compile'
+    }
+    
+    stage('Code Analysis'){
+        bat 'mvn sonar:sonar -Dsonar.host.url=http://localhost:9000'
+    }
+    
+    stage('Binary Management'){
+        bat 'mvn package'
+        bat "curl -v --user admin:admin123 --upload-file target\\*.war http://localhost:8081/repository/helloworld/%BUILD_ID%/helloworld.war"
+    }
+    
+    stage('Deployment'){
+        bat 'curl -L "http://localhost:8081/repository/helloworld/%BUILD_ID%/helloworld.war" -o E:\\user\\Servers\\apache-tomcat-8.5.6-windows-x64\\apache-tomcat-8.5.6\\webapps\\helloworld.war -u admin:admin123'
+    }
+}
+
 
