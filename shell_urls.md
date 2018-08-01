@@ -38,6 +38,8 @@ http://tldp.org/guides.html
 getopts:https://stackoverflow.com/questions/16483119/an-example-of-how-to-use-getopts-in-bash
 
 
+Linuxconfig.org
+
 https://linuxconfig.org/how-to-use-getopts-to-parse-a-script-options
 
 https://gist.github.com/lee2sman/423ef08fc2318969b3eaaf5d1e14e02e
@@ -45,3 +47,5 @@ https://gist.github.com/lee2sman/423ef08fc2318969b3eaaf5d1e14e02e
 https://linuxconfig.org/how-to-use-getopts-to-parse-a-script-options
 
 https://linuxconfig.org/linux-tutorials
+
+https://linuxconfig.org/bash-scripts-to-scan-and-monitor-network
