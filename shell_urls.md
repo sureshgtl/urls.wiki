@@ -31,4 +31,8 @@ https://www.tldp.org/LDP/abs/abs-guide.pdf
 
 https://www.tldp.org/HOWTO/pdf/Bash-Prog-Intro-HOWTO.pdf
 
+TDLP online:
+
+http://tldp.org/guides.html
+
 
