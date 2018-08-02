@@ -49,3 +49,5 @@ https://linuxconfig.org/how-to-use-getopts-to-parse-a-script-options
 https://linuxconfig.org/linux-tutorials
 
 https://linuxconfig.org/bash-scripts-to-scan-and-monitor-network
+
+arguments : http://www.bashguru.com/2009/11/how-to-pass-arguments-to-shell-script.html
