@@ -55,3 +55,8 @@ arguments : http://www.bashguru.com/2009/11/how-to-pass-arguments-to-shell-scrip
 Read the docs:
 
 https://media.readthedocs.org/pdf/devops-notes/latest/devops-notes.pdf
+
+
+sort uniq
+
+https://learnbyexample.gitbooks.io/linux-command-line/content/Text_Processing.html#sort
