@@ -60,3 +60,5 @@ https://media.readthedocs.org/pdf/devops-notes/latest/devops-notes.pdf
 sort uniq
 
 https://learnbyexample.gitbooks.io/linux-command-line/content/Text_Processing.html#sort
+ Getopts:
+https://stackoverflow.com/questions/11279423/bash-getopts-with-multiple-and-mandatory-options
