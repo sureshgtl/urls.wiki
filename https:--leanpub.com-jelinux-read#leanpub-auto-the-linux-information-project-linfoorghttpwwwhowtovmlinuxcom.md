@@ -1,0 +1,1 @@
+https://leanpub.com/jelinux/read#leanpub-auto-the-linux-information-project-linfoorghttpwwwhowtovmlinuxcom
