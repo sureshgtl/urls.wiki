@@ -13,4 +13,6 @@ good:
 
 https://www.regular-expressions.info/quickstart.html
 
+https://www.google.com/search?q=more+examples+of+*+and+%3F+in+regular+expression+in+linux&ei=IzFsW8GCBZucvQTwlZeoBg&start=60&sa=N&biw=1366&bih=662
+
 
