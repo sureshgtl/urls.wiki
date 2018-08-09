@@ -9,4 +9,8 @@ https://www.digitalocean.com/community/tutorials/using-grep-regular-expressions-
 
 https://www.cs.cmu.edu/~ab/15-123S09/lectures/Lecture%2018%20-%20Regular%20Expressions.pdf
 
+good:
+
+https://www.regular-expressions.info/quickstart.html
+
 
