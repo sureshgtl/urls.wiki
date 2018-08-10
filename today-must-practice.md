@@ -1,0 +1,1 @@
+https://www.uppmax.uu.se/digitalAssets/602/c_602260-l_1-k_uppmax-bash-scripts.pdf
